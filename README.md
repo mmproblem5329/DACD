@@ -8,9 +8,9 @@ Xiaoxuan Xiu<sup>1</sup>, Ye Tian<sup>1,*</sup>, He Zhang<sup>2</sup>, Jian Sun<
 <sup>2</sup> Southwest Jiaotong University<br>
 <sup>*</sup> Corresponding author
 
-Accepted by **IEEE Transactions on Vehicular Technology (TVT)**.
+Published in **IEEE Transactions on Vehicular Technology (Early Access)**.
 
-**Paper: coming soon | Code: coming soon**
+**[Paper](https://doi.org/10.1109/TVT.2026.3765049) | Code: coming soon**
 
 ## Overview
 
